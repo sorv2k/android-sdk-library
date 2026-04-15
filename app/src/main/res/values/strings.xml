@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UtilSDK Sample</string>
+    <string name="fab_refresh_description">Refresh all utility results</string>
+</resources>

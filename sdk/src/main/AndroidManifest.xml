@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        Normal permissions required by NetworkUtils.
+        These are automatically merged into the consuming app's manifest by Android's
+        manifest merger — no manual declaration needed by consumers.
+        Both are install-time permissions (no runtime request dialog shown to users).
+    -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+</manifest>

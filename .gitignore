@@ -1,0 +1,31 @@
+# Built outputs
+/build
+/app/build
+/sdk/build
+
+# Gradle wrapper cache (keep gradlew scripts, ignore downloaded distributions)
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
+**/.DS_Store
+
+# Android-specific
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Secrets / keystores
+*.keystore
+*.jks
+*.p12
+
+# ProGuard mapping files
+mapping.txt
+seeds.txt
+usage.txt
