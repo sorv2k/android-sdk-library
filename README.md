@@ -1,6 +1,6 @@
 # UtilSDK
 
-[![](https://jitpack.io/v/YOUR_GITHUB_USERNAME/android-sdk-library.svg)](https://jitpack.io/#YOUR_GITHUB_USERNAME/android-sdk-library)
+[![](https://jitpack.io/v/sorv2k/android-sdk-library.svg)](https://jitpack.io/#sorv2k/android-sdk-library)
 ![API](https://img.shields.io/badge/API-24%2B-brightgreen.svg)
 
 A small Android utility library in Kotlin. No setup, just import and call.
@@ -18,7 +18,7 @@ repositories {
 Add the dependency:
 
 ```kotlin
-implementation("com.github.YOUR_GITHUB_USERNAME:android-sdk-library:TAG")
+implementation("com.github.sorv2k:android-sdk-library:v1.0.2")
 ```
 
 ## What's included
